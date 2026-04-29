@@ -1,0 +1,27 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Virtual env
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project files not needed for deployment
+pdf_images/
+pdf_output.txt
+new_blueprint_output.txt
+extract_pdf.py
+extract_new_pdf.py
+extract_images.py
+app_backup.py
+app_v2_backup.py
+app_v3.py
+*.pdf
